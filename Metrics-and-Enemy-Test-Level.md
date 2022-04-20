@@ -2,7 +2,7 @@
 To create the metrics for my level, I created a very simple test level.
 
 ## Hallways and Ceilings
-Narrow hallways are 96 quake units wide and the standard hallway is going to be 192 quake units. in narrow hallways, ceilings should be 96 units tall, medium rooms should be 192 units high, and large rooms should have ceiling heights of //
+Narrow hallways are 96 quake units wide and the standard hallway is going to be 192 quake units. in narrow hallways, ceilings should be 96 units tall, and medium rooms should be 192 units high.
 ![NarrowHallway](https://user-images.githubusercontent.com/55122417/164126806-5b893f7a-8322-4bf3-9faf-cf6e58cb5926.JPG)
 ![LargerHallway](https://user-images.githubusercontent.com/55122417/164126808-6cdef568-ff1d-40ba-b408-75edae443c43.JPG)
 
