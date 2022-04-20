@@ -11,7 +11,7 @@ the average cover is going to be 32 quake units and the full body cover is going
 ![Cover](https://user-images.githubusercontent.com/55122417/164126442-2d7d921d-a5a8-4080-8401-7edd07e5f7df.JPG)
 
 ## Jumps
-The average vertical jump will be 32 quake units tall. 
+The average vertical jump will be 32 quake units tall. The bright green jumps are ideal, red jumps are to tall, and dark green jumps are usable //
 ![VertJumps](https://user-images.githubusercontent.com/55122417/164126356-32cd730b-335a-40d5-aa74-c579bac54091.JPG)
 the easier horizontal jumps will be // and the harder horizontal jumps will be //.
 ![Jumps](https://user-images.githubusercontent.com/55122417/164126429-cf40f77b-9782-4095-8bc9-ce14edd5ea0f.JPG)
