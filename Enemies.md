@@ -14,3 +14,5 @@ Rottweilers are fast and loud. I feel this makes great surprises and ancillary t
 ## Heavy
 ### Ogre
 Ogres are great for soaking up hits and keeping the player moving. The grenades deny the player movement space and their high damage chainsaw arms deny the area close to the Ogre itself. The nature of the grenade launcher makes them great enemy for placement on elevated areas but their ability to soak up damage makes them good at being right next to the player. Their main weakness is areas where players can easily dodge the grenades or be singled out because the player can cause a knock down animation that interupts the Ogres actions.
+![ogre](https://user-images.githubusercontent.com/55122417/164131741-dcd49c0c-b324-4312-ad0a-8914487e07bc.JPG)
+
