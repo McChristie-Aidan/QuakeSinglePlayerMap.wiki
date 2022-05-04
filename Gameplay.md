@@ -1,1 +1,3 @@
-#temp
+My process for designing the gameplay of this map was to start with the general spaces and then extrapolate with enemies. Then once I have the enemies in, I like to extrapolate further by adding secret rooms that more enemies can pop out of. I also tried to be conscious of the framing of each room and encounter so that the player is being subtly guided. For this pass, I've tried to lower the difficulty while trying to preserve the general idea of the encounters. I added an elevator in the armory so the player doesn't need to backtrack so far. Finally, I made the first iteration on the court yard encounter.
+### Map Playthrough
+https://youtu.be/IpmVa0Nj6Zk
