@@ -1,1 +1,1 @@
-Welcome to the QuakeSinglePlayerMap wiki!
+This is a wiki to document the design progress of my quake map titled "Galshara Ruins". I created this map as a way to hone my design skills. I'm primarily a programmer with minor design experience so I figure this would be a good way to work on strictly my design abilities. The wiki pages on the right side will link to documentation for different aspects that I aimed to tackle when it came to planning and iterating on the map.
